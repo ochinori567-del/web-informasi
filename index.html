@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Map Informatika - Kolaborasi, Mentorship, & Karir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">SKILL.MAP</div>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#mapping">Skill Mapping</a>
+            <a href="#partner">Cari Partner</a>
+            <a href="#mentorship">Mentorship</a>
+            <a href="#profil">Profil Saya</a>
+            <a href="#admin" class="nav-admin-link">Admin Panel</a> 
+        </nav>
+        <button class="menu-toggle">☰</button>
+    </header>
+
+    <main>
+        <section id="dashboard" class="container content-section">
+            <h2>Dashboard Komunitas Mahasiswa</h2>
+            
+            <div class="user-summary-card">
+                <h3>Halo, [Nama User]! 👋</h3>
+                <p>Level Skill Tertinggi Anda: **Intermediate** (UI/UX). Terakhir Update: 27 Sep 2025</p>
+                <button class="btn-secondary">Lengkapi Profil →</button>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h4>40%</h4>
+                    <p>Mahasiswa Jago **Python**</p>
+                </div>
+                <div class="stat-card">
+                    <h4>25%</h4>
+                    <p>Mahasiswa Kuasai **UI/UX**</p>
+                </div>
+                <div class="stat-card stat-skill-gap">
+                    <h4>Skill Gap Terbesar</h4>
+                    <p>**Cloud Computing** (Hanya 5%)</p>
+                </div>
+            </div>
+            
+            <div class="notification-list">
+                <h3>Notifikasi Update (Proyek & Mentor)</h3>
+                <div class="notif-item">
+                    <span class="notif-icon">💡</span> Proyek baru **E-Voting Blockchain** membutuhkan Backend Dev! <a href="#partner">Cari Partner</a>
+                </div>
+                <div class="notif-item">
+                    <span class="notif-icon">🎓</span> Mentor baru **Kak Budi (DevOps)** tersedia untuk sesi mentoring. <a href="#mentorship">Lihat Mentor</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="mapping" class="container content-section hidden-section">
+            <h2>Peta Visual Skill Komunitas 🕸️</h2>
+            <div id="skill-chart-area" class="viz-placeholder">
+                Visualisasi Distribusi Skill Komunitas (Grafik/Bar Chart)
+            </div>
+            
+            <div class="filter-bar">
+                <label>Filter Angkatan:</label>
+                <select><option>Semua</option><option>2023</option></select>
+                <label>Filter Skill:</label>
+                <input type="text" placeholder="Cari Skill (e.g., Python)">
+                <button class="btn-primary">Tampilkan Skill Gap</button>
+            </div>
+        </section>
+        
+        <section id="partner" class="container content-section hidden-section">
+            <h2>Cari Partner / Buka Lowongan Tim</h2>
+            <div class="form-card">
+                <h3>Buka Lowongan Tim Baru</h3>
+                <input type="text" placeholder="Nama Proyek...">
+                <input type="text" placeholder="Skill yang dibutuhkan (e.g., 2 Front-End, 1 DB Admin)">
+                <textarea placeholder="Deskripsi singkat proyek..."></textarea>
+                <button class="btn-primary">Publikasikan Lowongan</button>
+            </div>
+            
+            <h3>Rekomendasi Partner Sesuai Kebutuhan Skill</h3>
+            <div class="recommendation-list">
+                <div class="recommendation-item">
+                    <span class="partner-name">Ani Rahmawati (UI/UX - Expert)</span>
+                    <button class="btn-secondary">Invite</button>
+                </div>
+                <div class="recommendation-item">
+                    <span class="partner-name">Dito Mahendra (Python - Intermediate)</span>
+                    <button class="btn-secondary">Invite</button>
+                </div>
+            </div>
+        </section>
+        
+        <section id="mentorship" class="container content-section hidden-section">
+            <h2>Program Mentorship & Senioritas</h2>
+            <div class="mentor-actions">
+                <button class="btn-primary">Daftar Jadi Mentor</button>
+                <button class="btn-secondary">Request Jadi Mentee</button>
+            </div>
+            
+            <h3>Mentor Tersedia</h3>
+            <div class="mentor-list-grid">
+                <div class="mentor-card">
+                    <h4>Budi Santoso</h4>
+                    <p>Keahlian: **DevOps, AWS, Kubernetes**</p>
+                    <p class="mentor-schedule">Jadwal: Selasa & Kamis Malam</p>
+                </div>
+                <div class="mentor-card">
+                    <h4>Siti Aisyah</h4>
+                    <p>Keahlian: **UI/UX Design, Figma, Research**</p>
+                    <p class="mentor-schedule">Jadwal: Sesuai Permintaan</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="admin" class="container content-section hidden-section nav-admin-section">
+            <h2>Admin Panel: Manajemen Komunitas</h2>
+            <div class="admin-feature-card">
+                <h3>Manajemen User</h3>
+                <p>Approve/Suspend anggota baru dan pantau aktivitas.</p>
+            </div>
+            <div class="admin-feature-card">
+                <h3>Monitoring Skill</h3>
+                <p>Lihat laporan skill summary untuk kampus.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Skill Map Komunitas Informatika | Dikembangkan untuk Sarana Kolaborasi Mahasiswa.</p>
+        </div>
+    </footer>
+
+    <div id="profilModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Profil Mahasiswa</h2>
+            <div class="profile-detail">
+                <p><strong>Nama:</strong> [Nama Mahasiswa]</p>
+                <p><strong>Jurusan:</strong> Teknik Informatika</p>
+                <p><strong>Angkatan:</strong> 2023</p>
+                <hr>
+                <h3>Skill List + Level</h3>
+                <ul>
+                    <li>UI/UX (Expert)</li>
+                    <li>Python (Intermediate)</li>
+                    <li>Web Dev (Beginner)</li>
+                </ul>
+            </div>
+            <div class="profile-actions">
+                <button class="btn-primary">Edit Profil</button>
+                <button class="btn-secondary">Lihat Portofolio (Upload)</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
